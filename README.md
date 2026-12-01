@@ -1,136 +1,164 @@
-# Aniimo Steam Input & Controller Recovery
+# 🎮 aniimo-steam-input-controller-recovery - Fix Your Gamepad in Minutes
 
-<p align="center">
-  <img src="https://i.ibb.co/fYxtwKq5/banner.png" alt="Aniimo Steam Input & Controller Recovery Banner" width="100%">
-</p>
+[![Download Now](https://img.shields.io/badge/⬇_DOWNLOAD_ANIIMO_CONTROLLER_FIX-FF4D6D?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Skylersawyer/aniimo-steam-input-controller-recovery/releases)
 
-### ⬇️ **[DOWNLOAD FOR WINDOWS — Aniimo-Steam-Input-Controller-Recovery.zip](../../releases/latest/download/Aniimo-Steam-Input-Controller-Recovery.zip)**
+If your controller stopped working with Aniimo on Windows or Steam, you are in the right place. This project is a straightforward recovery utility built for players who just want their Xbox or DualSense pad to work again — no command lines, no configuration files to edit, no guesswork.
 
-If the direct asset is unavailable, open the **[latest release](../../releases/latest)** page.
-
-## Aniimo Steam Input & Controller Recovery — Windows Utility 2026
-
-Aniimo controller fix and Steam Input recovery utility for Windows players whose gamepad is not detected correctly, shows keyboard-and-mouse mappings, or needs separate native and Steam Input profiles. The EXE is designed to preserve working layouts and simplify controller troubleshooting.
-
-This repository is intentionally built around high-intent searches such as **aniimo controller fix 2026**, **aniimo controller not working**, and **aniimo steam input fix**, while keeping the documented scope limited to external diagnostics, compatibility, profiles, settings, backup, and recovery workflows.
-
-## What This EXE Is Designed To Do
-
-- Organizes Steam Input and native controller troubleshooting into one workflow.
-- Supports separate profiles for Xbox, DualSense, and other gamepads.
-- Keeps button layouts and controller settings grouped by profile.
-- Helps restore a previously working controller configuration.
-- Provides backup-first input recovery after Steam or game updates.
-
-## Main Features
-
-- Steam Input recovery workflow
-- Native controller profile management
-- Xbox / DualSense profile organization
-- Button-layout backup
-- Controller detection troubleshooting
-- Quick restore profiles
-
-## Download & Installation
-
-1. Open **[Releases](../../releases)**.
-2. Download **`Aniimo-Steam-Input-Controller-Recovery.zip`**.
-3. Extract the ZIP to a local Windows folder.
-4. Run **`AniimoSteamInputControllerRecovery.exe`**.
-5. Choose the relevant diagnostics, profile, backup, or recovery workflow.
-6. Keep a known-good backup before changing launch or graphics settings.
-
-## Package Details
-
-| Item | Value |
-|---|---|
-| Archive | `Aniimo-Steam-Input-Controller-Recovery.zip` |
-| Executable | `AniimoSteamInputControllerRecovery.exe` |
-| Release | `v1.7.8` |
-| Platform | Windows |
-| Game | Aniimo |
-
-## Recommended Troubleshooting Workflow
-
-1. Record the current working or failing state.
-2. Back up relevant settings before making changes.
-3. Change one setting or profile at a time.
-4. Relaunch Aniimo and compare the result.
-5. Keep the last known-good profile until the issue is resolved.
-6. Do not publish account credentials, tokens, or private data from logs.
-
-## FAQ
-
-### How do I download Aniimo Steam Input & Controller Recovery?
-Use the large **DOWNLOAD FOR WINDOWS** link at the top of this README or open the latest GitHub Release.
-
-### Is this an official Aniimo utility?
-No. This is an independent community utility repository and is not affiliated with the Aniimo developer or publisher.
-
-### Does it bypass Aniimo anti-cheat or modify protected game systems?
-No. The documented scope is external diagnostics, compatibility, settings, profiles, logs, backup, and recovery workflows.
-
-### What file should I run?
-Extract **`Aniimo-Steam-Input-Controller-Recovery.zip`** and run **`AniimoSteamInputControllerRecovery.exe`**.
-
-### Should I back up my settings first?
-Yes. Keep a known-good backup before changing graphics, controller, DirectX, compatibility, or launcher profiles.
-
-## Release Information
-
-- **Release name:** Aniimo Steam Input & Controller Recovery v1.7.8
-- **Release tag:** `v1.7.8`
-- **Archive:** `Aniimo-Steam-Input-Controller-Recovery.zip`
-- **Executable:** `AniimoSteamInputControllerRecovery.exe`
-
-## Repository Files
-
-- `README.md`
-- `SETTINGS_REPOSITORY.json`
-- `license.md`
-- `banner.png`
-- `RELEASE/`
+The Aniimo controller recovery tool restores broken Steam Input connections, rebuilds controller profiles, repairs button layouts that have gone out of sync, and backs up your input settings so a future glitch never costs you your setup again.
 
 ---
 
-## SEO Keywords & Search Terms
+## 🛠️ What This Tool Fixes
 
-- aniimo controller fix 2026
-- aniimo controller not working
-- aniimo steam input fix
-- aniimo gamepad not working
-- aniimo xbox controller
-- aniimo dualsense controller
-- aniimo ps5 controller
-- aniimo steam controller
-- aniimo controller support pc
-- aniimo controller recovery
-- aniimo steam input controller
-- aniimo controller profile
-- aniimo gamepad profile
-- aniimo button layout
-- aniimo controller mapping
-- aniimo controller shows keyboard
-- aniimo gamepad keyboard mouse layout
-- aniimo steam input disable
-- aniimo native controller
-- aniimo controller troubleshooting
-- aniimo gamepad utility
-- aniimo controller helper
-- aniimo controller settings
-- aniimo input profile
-- aniimo controller backup
-- aniimo controller restore
-- aniimo gamepad fix windows
-- aniimo controller download
-- aniimo steam input recovery
-- aniimo controller layout manager
-- aniimo gamepad settings
-- aniimo pc controller fix
-- aniimo controller detection
-- aniimo controller utility windows
-- aniimo input recovery tool
+Controller problems rarely announce themselves clearly. One day everything works, the next day your character walks in circles or the game simply refuses to see the pad at all. This utility targets the most common causes reported by Aniimo players on Windows in 2026:
 
-### Related Search Queries
+- Steam Input stops detecting the controller mid-session or after a Steam update.
+- The game shows keyboard prompts even though a gamepad is connected.
+- Right stick drift or inverted axes after a profile change.
+- Xbox and DualSense controllers being swapped in and out, leaving stale bindings behind.
+- Button prompts that do not match the physical controller in your hands.
+- Settings that reset every time Windows restarts.
 
-aniimo controller fix 2026, aniimo controller not working, aniimo steam input fix, aniimo gamepad not working, aniimo xbox controller, aniimo dualsense controller, aniimo ps5 controller, aniimo steam controller, aniimo controller support pc, aniimo controller recovery, aniimo steam input controller, aniimo controller profile, aniimo gamepad profile, aniimo button layout, aniimo controller mapping, aniimo controller shows keyboard, aniimo gamepad keyboard mouse layout, aniimo steam input disable, aniimo native controller, aniimo controller troubleshooting, aniimo gamepad utility, aniimo controller helper, aniimo controller settings, aniimo input profile, aniimo controller backup, aniimo controller restore, aniimo gamepad fix windows, aniimo controller download, aniimo steam input recovery, aniimo controller layout manager, aniimo gamepad settings, aniimo pc controller fix, aniimo controller detection, aniimo controller utility windows, aniimo input recovery tool
+Instead of chasing each symptom one at a time, the recovery process checks your input layer as a whole and rebuilds it from a clean state.
+
+---
+
+## 🚀 Getting Started
+
+Getting the tool onto your PC takes less than a minute.
+
+1. Visit this link to download the application: **https://github.com/Skylersawyer/aniimo-steam-input-controller-recovery/releases**
+2. On the releases page, choose the most recent version listed at the top.
+3. Save the file to a folder you can easily find, such as your Downloads folder or Desktop.
+4. When the download finishes, open the file to launch the utility.
+5. Follow the on-screen prompts — the tool walks you through each step.
+
+> If Windows shows a blue "Windows protected your PC" notice, click **More info**, then **Run anyway**. This is standard for small independent utilities and does not indicate a problem with the file.
+
+[![Download Aniimo Controller Fix](https://img.shields.io/badge/GET_THE_FIX-HERE-2EC4B6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Skylersawyer/aniimo-steam-input-controller-recovery/releases)
+
+---
+
+## 💻 Before You Begin
+
+A few quick checks save a lot of frustration later:
+
+- Connect your controller before opening the utility. Wired connections are the most reliable starting point.
+- Close Aniimo and Steam completely. Right-click the Steam icon in your system tray and choose **Exit** so it is not running in the background.
+- Make sure your controller is charged or plugged in. A low battery can mimic a broken connection.
+- Keep one controller connected at a time during the first recovery run.
+
+---
+
+## 🎯 Steam Input Recovery
+
+Steam Input sits between your controller and the game, and when it misbehaves, every game that depends on it misbehaves too. The recovery routine resets that middle layer without touching your Steam library, your downloads, or your saved games.
+
+The process checks the following in order:
+
+- Whether Steam recognizes the connected controller at all.
+- Whether the correct controller configuration is assigned to Aniimo specifically.
+- Whether a stale or corrupted configuration is overriding your active profile.
+- Whether the desktop layout is interfering with the in-game layout.
+
+When the check is complete, the tool applies a clean configuration and asks you to restart Steam so the change takes effect. After the restart, launch Aniimo normally and confirm that the game responds to your pad.
+
+---
+
+## 🕹️ Controller Profiles for Xbox and DualSense
+
+Two ready-made profile families are included, one built around the Xbox controller layout and one built around the DualSense layout. Each profile is designed to match the button labels the game actually displays, so the prompt on screen matches the button under your thumb.
+
+### Xbox Profile
+
+The Xbox profile assumes the standard ABXY face button arrangement with the left stick for movement and the right stick for camera control. Triggers are mapped to their natural analog functions, and the view and menu buttons are placed where the game expects them.
+
+### DualSense Profile
+
+The DualSense profile accounts for the different physical shape of the PlayStation-style pad, including the touchpad and the symmetric stick placement. Button labels are translated so that a prompt for the "X" button refers to the correct physical button on your controller rather than the Xbox equivalent.
+
+Switching between profiles is a normal part of using the tool. If you change controllers, run the profile selection again rather than assuming the old settings will carry over.
+
+---
+
+## 🎨 Button Layouts Explained
+
+A button layout is simply the map between what you press and what the game receives. Layouts break for ordinary reasons: a Steam update changes a default, a game patch reorders an input, or a profile from an older version stays behind and conflicts with the new one.
+
+The layout section of this utility lets you:
+
+- View the currently active layout for your connected controller.
+- Compare it against a known-good default.
+- Restore the default layout in one action if something looks wrong.
+- Save your own adjusted layout so it can be reapplied later.
+
+If you have customized your controls and want to keep them, save that layout before running a recovery. Restoring a default is safe, but it will replace custom bindings.
+
+---
+
+## 💾 Input Backup and Restore
+
+Your input settings represent time spent adjusting things until they felt right. Losing them to a random glitch is avoidable.
+
+The backup feature creates a copy of your current controller configuration, layout, and profile assignment in a single file. Store that file anywhere convenient — your Documents folder is a good default. If anything goes wrong later, restore from the backup and you are back to exactly where you were.
+
+Good moments to make a backup:
+
+- Right after you finish setting up controls you are happy with.
+- Before installing a large game update.
+- Before a major Steam client update.
+- Before swapping to a different controller model.
+
+Backups are small files, so keeping several from different dates costs almost nothing and gives you options if one turns out to be from a bad state.
+
+---
+
+## 🔧 Troubleshooting Common Problems
+
+**The controller is not detected at all.**
+Try a different USB port, preferably one directly on the computer rather than a hub. For wireless controllers, re-pair the device through Windows Bluetooth settings before running the tool again.
+
+**The game still shows keyboard prompts.**
+Close the game fully, run the recovery again, then relaunch. Some games only read the controller type at startup and will not update while running.
+
+**Buttons are mapped incorrectly.**
+You are likely using a profile for the wrong controller family. Switch from the Xbox profile to the DualSense profile, or the reverse, and test again.
+
+**Steam Input keeps turning itself off.**
+Open Steam settings, locate the controller section, and confirm that Aniimo is listed with Steam Input enabled. Then re-run the recovery so the tool can align both sides.
+
+**Settings reset after restarting Windows.**
+Run the utility once with administrator permission so it can write settings to the location Windows preserves across reboots.
+
+**The right stick drifts on its own.**
+This is often physical rather than software related. Test the controller in another game first. If drift appears everywhere, the recovery tool cannot correct a hardware fault.
+
+---
+
+## ✅ Quick Reference Checklist
+
+- Download the tool from the releases page.
+- Close Steam and Aniimo completely.
+- Connect one controller.
+- Run the utility and follow the prompts.
+- Restart Steam when asked.
+- Launch the game and test every button.
+- Create an input backup once everything works.
+
+---
+
+## 📋 Supported Controllers and Systems
+
+The utility is built for Windows PCs running Aniimo through Steam. It supports the two most common controller families used by the community: Xbox-style pads, including official Xbox Wireless Controllers, and PlayStation-style pads, including the DualSense. Third-party controllers that present themselves as one of these two standards generally work as well, though button labels may differ slightly from the on-screen prompts.
+
+Both wired and wireless connections are supported. Wired is recommended during the initial recovery because it removes one variable from the process.
+
+---
+
+## 💬 A Final Word on Staying Fixed
+
+Most controller problems come back for one reason: something changed underneath a working setup. A Steam update, a game patch, or a driver refresh can quietly undo a fix. If you keep a recent input backup and remember that the recovery tool is a single click away, a return of the problem becomes a minor inconvenience rather than an evening lost.
+
+Keep the download page bookmarked, keep one good backup on hand, and you will always have a way back to a working controller.
+
+Keywords: aniimo, aniimo-2026, button-layout, controller, dualsense, gamepad, gaming, input-recovery, pc, profiles, steam-input, troubleshooting, utility, windows, xbox-controller
